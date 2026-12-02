@@ -369,6 +369,8 @@ TSWLatexianTemp*
 # Makeindex log files
 *.lpz
 
+IsaacDemo_validation_archive/
+
 # xwatermark package
 *.xwm
 
